@@ -1,0 +1,24 @@
+{
+  "Name": "Viewing videos of different Social Relationship interactions: fNIRS and Social Relationship Data",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-NC-4.0",
+  "Version": "1.0.0",
+  "Authors": [
+    "Esposito, Gianluca"
+  ],
+  "EthicsApprovals": [
+    "The study was approved by the ethics committee and informed consent was obtained from all participants prior to the study. Ethics Statement The studies involving human participants were reviewed and approved by the Nanyang Technological University, Psychology Program, Ethics Committee. (europepmc:PMC7108494 (doi:10.3389/fpsyg.2020.00490))"
+  ],
+  "ReferencesAndLinks": [
+    "https://researchdata.ntu.edu.sg/citation?persistentId=doi:10.21979/N9/TSVWRR",
+    "https://doi.org/10.3389/fpsyg.2020.00490"
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://researchdata.ntu.edu.sg/citation?persistentId=doi:10.21979/N9/TSVWRR",
+      "DOI": "doi:10.21979/n9/tsvwrr"
+    }
+  ],
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+}

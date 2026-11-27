@@ -1,0 +1,11 @@
+{
+  "TaskName": "nirs",
+  "SamplingFrequency": 7.8125,
+  "NIRSChannelCount": 40,
+  "NIRSSourceOptodeCount": 8,
+  "NIRSDetectorOptodeCount": 7,
+  "RecordingDuration": 432.512,
+  "RecordingType": "continuous",
+  "Manufacturer": "NIRx Medizintechnik GmbH",
+  "ManufacturersModelName": "NIRSport 8x8"
+}
