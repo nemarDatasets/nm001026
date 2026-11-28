@@ -1,6 +1,10 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Viewing videos of different Social Relationship interactions: fNIRS and Social Relationship Data",
+  "description": "A functional near-infrared spectroscopy (fNIRS) dataset recorded while participants viewed video clips depicting different types of social relationship interactions, such as romantic and friendship interactions. The release includes fNIRS recordings and accompanying social relationship data, and is formatted in BIDS with SNIRF files. It supports investigation of prefrontal cortex responses to social relationship perception.",
+  "license": "CC-BY-NC-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Esposito, Gianluca": {
       "orcid": "0000-0002-9442-0254",
@@ -11,6 +15,28 @@
       ]
     }
   },
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "social relationships"
+    },
+    {
+      "term": "video viewing"
+    },
+    {
+      "term": "prefrontal cortex"
+    },
+    {
+      "term": "social cognition"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.21979/n9/tsvwrr",
@@ -33,14 +59,11 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Viewing videos of different Social Relationship interactions: fNIRS and Social Relationship Data",
-  "license": "CC-BY-NC-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "fNIRS Dataset",
   "modalities": [
     "nirs"
   ],
-  "resource_type_specific": "fNIRS Dataset",
   "sizes": [
     "85.27 MB (70 files)"
   ],
@@ -50,23 +73,5 @@
     ".tsv",
     ".yml"
   ],
-  "description": "A BIDS-formatted functional near-infrared spectroscopy (fNIRS) dataset recorded while participants viewed videos depicting different types of social relationship interactions, such as romantic and friendship interactions. It also includes social relationship data. The data were originally released through DR-NTU (Data) and prepared for open release on NEMAR.",
-  "keywords": [
-    {
-      "term": "fNIRS"
-    },
-    {
-      "term": "social relationships"
-    },
-    {
-      "term": "video viewing"
-    },
-    {
-      "term": "prefrontal cortex"
-    },
-    {
-      "term": "personality"
-    }
-  ],
-  "source_hash": "56770c13af296f1784cb9ae6d9e95233402dca9070119063415c1f49314224c6"
+  "source_hash": "a5f0f48c2d28ec669983fdb6e6e561ff54d80f952d94c61dbf8dc64fb8908e4c"
 }
