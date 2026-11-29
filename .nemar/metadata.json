@@ -2,7 +2,7 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Viewing videos of different Social Relationship interactions: fNIRS and Social Relationship Data",
-  "description": "A functional near-infrared spectroscopy (fNIRS) dataset recorded while participants viewed video clips depicting different types of social relationship interactions, such as romantic and friendship interactions. The release includes fNIRS recordings and accompanying social relationship data, and is formatted in BIDS with SNIRF files. It supports investigation of prefrontal cortex responses to social relationship perception.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from participants who viewed videos depicting different types of social relationship interactions, such as romantic and friendship interactions. The data are organized in BIDS format with SNIRF files (one subject per participant archive of the source release) and template optode positions from the NIRStar probeInfo files (not digitised per participant). The data were redistributed from the NTU DR-NTU data repository.",
   "license": "CC-BY-NC-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -29,12 +29,10 @@
       "term": "prefrontal cortex"
     },
     {
-      "term": "social cognition"
+      "term": "personality"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "term": "Spectroscopy, Near-Infrared"
     }
   ],
   "related_identifiers": [
@@ -65,7 +63,7 @@
     "nirs"
   ],
   "sizes": [
-    "85.27 MB (70 files)"
+    "256 MB (208 files)"
   ],
   "formats": [
     ".json",
@@ -73,5 +71,6 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "a5f0f48c2d28ec669983fdb6e6e561ff54d80f952d94c61dbf8dc64fb8908e4c"
+  "methods_description": "fNIRS was recorded with a NIRx system (NIRStar software) using 8 sources and 7 detectors, with a nominal source-detector distance of 30 mm. Recordings are stored as SNIRF files. Optode positions are template cap-layout coordinates taken from the NIRStar probeInfo files and were not digitised per participant.",
+  "source_hash": "f3fb769bbc553f85e77d6ccdac53c66ff92bec5ef1b124cf6c43d5de06f06d9e"
 }
