@@ -14,3 +14,18 @@ BIDS-formatted FNIRS dataset prepared for open release on NEMAR under **CC-BY-NC
 ## SNIRF container notes
 - Optode positions are stored as NaN in the SNIRF probe: the conversion kept only positions stored inside the original recording files, and these carried none (earlier versions of these files held zeros, which are not positions). Positions kept elsewhere in the original release (for example probe or layout files) may still be recovered.
 - All 70 files open with `mne.io.read_raw_snirf` (MNE-Python 1.13.2) and pass the pysnirf2 validator; the data arrays are identical to the previous version.
+
+## Optode positions
+- The recording files now carry 3D optode positions (SNIRF probe/sourcePos3D and detectorPos3D, millimetres) and optodes.tsv lists the same coordinates.
+- Source: the NIRStar `*_probeInfo.mat` files of the release (NTU DR-NTU Dataverse doi:10.21979/N9/TSVWRR, one *_probeInfo.mat per participant archive; fields probeInfo.probes.coords_s3 and coords_d3; the files do not name the head model). All 70 probeInfo files of the release hold the same optode coordinates (8 sources, 7 detectors), so one layout is used for every recording.
+- These are template positions of the cap layout on a standard head model written by the acquisition software. They were not digitised per participant. The probeInfo files carry no unit field; the values are centimetres (the convention of this NIRx format, as read by MNE-Python's NIRx reader, and the only reading under which the distances match the nominal values of the NIRStar headers) and are written here in millimetres. coordsystem.json says Other because the files do not state the exact template variant or coordinate frame.
+- Source-detector distances computed from these positions: 25.6-46.8 mm for the regular channels (the NIRStar headers give nominal 30 mm).
+- The 2D layout coordinates of probeInfo (coords_s2/coords_d2, unitless drawing coordinates) are not converted.
+
+## Structure of this copy (revised 2026-11-28)
+- One subject per participant archive of the source release: `sub-<NN>` is the archive `3Love_<N>.zip` (participants.tsv, column source_id).
+- An earlier revision of this copy filed all recordings under a single subject `sub-2016` (the year in the NIRx file names was read as a subject number). Files were renamed; signal files are unchanged.
+- Each recording was matched to its source archive by content (number of samples and per-channel means of the first 1000 samples of the NIRx .wl1/.wl2 files).
+- Removed `sub-2016_task-nirs_run-677_nirs.snirf`: the source archive 3Love_65.zip stores the same NIRx recording twice (top level and a sub-folder); it is kept once.
+- The SNIRF files were not rewritten when the subjects were relabelled: the `SubjectID` tag inside each SNIRF file still holds the old label and should be ignored.
+- Missing samples in the source NIRx files are kept as NaN.

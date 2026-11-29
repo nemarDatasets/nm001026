@@ -1,0 +1,5 @@
+{
+  "NIRSCoordinateSystem": "Other",
+  "NIRSCoordinateUnits": "mm",
+  "NIRSCoordinateSystemDescription": "Optode positions from the NIRStar *_probeInfo.mat files of the source release (probeInfo.probes.coords_s3 / coords_d3; the files do not name the head model): template positions of the cap layout on a standard head model as written by the NIRx acquisition software, not digitised per participant. The values are centimetres (no unit field in the files; the distances then match the nominal values of the NIRStar headers) and are written here in millimetres. The exact template variant and coordinate frame are not stated in the files."
+}

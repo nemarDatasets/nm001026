@@ -1,0 +1,13 @@
+{
+  "TaskName": "videoviewing",
+  "SamplingFrequency": 7.8125,
+  "NIRSChannelCount": 40,
+  "NIRSSourceOptodeCount": 8,
+  "NIRSDetectorOptodeCount": 7,
+  "RecordingDuration": 470.4,
+  "RecordingType": "continuous",
+  "Manufacturer": "NIRx Medizintechnik GmbH",
+  "ManufacturersModelName": "NIRSport 8x8",
+  "SNIRFContainerNotes": "Optode positions are stored as NaN in the SNIRF probe: the conversion kept only positions stored inside the original recording files, and these carried none (earlier versions of these files held zeros, which are not positions). Positions kept elsewhere in the original release (for example probe or layout files) may still be recovered.",
+  "TaskDescription": "Source record description: \"participants were shown three video clips depicting a male-female pair either eating, exercising or baking together. Prior to the onset of each video, participants were told whether the pair of actors were friends, siblings or romantic partners.\""
+}

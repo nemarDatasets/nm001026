@@ -1,5 +1,12 @@
 1.0.1 2026-11-28
+  - One subject per participant archive of the source release (was: all recordings under sub-2016); files renamed, signal files unchanged.
+  - Task label set to videoviewing.
+  - Removed 1 recording(s) duplicating another recording of the release.
+
+1.0.1 2026-11-28
   - SNIRF files: unknown optode positions stored as NaN instead of placeholder numbers.
   - No data value was changed; README and *_nirs.json sidecars document the above.
 1.0.0 2026-11-27
   - Prepared clean BIDS release via nemar-digestion-framework (CC-BY-NC-4.0, verified ethics, privacy-sanitized).
+2026-11-28
+  - Optode positions added from the release's NIRStar probeInfo.mat files (template head-model positions, mm): SNIRF probe/sourcePos3D and detectorPos3D, optodes.tsv, coordsystem.json. Signal data, time, measurement lists and events are unchanged (verified by content hash).
