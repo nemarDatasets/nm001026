@@ -2,7 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Viewing videos of different Social Relationship interactions: fNIRS and Social Relationship Data",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from participants who viewed videos depicting different types of social relationship interactions, such as romantic and friendship interactions. The data are organized in BIDS format with SNIRF files (one subject per participant archive of the source release) and template optode positions from the NIRStar probeInfo files (not digitised per participant). The data were redistributed from the NTU DR-NTU data repository.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings of 69 adults who watched three 60-second silent video clips of a male-female pair eating, exercising or baking together. Before each clip, participants were told that the pair were friends, siblings or romantic partners, while the clip order stayed the same for everyone. Prefrontal activity was recorded during viewing. The BIDS copy also provides template optode positions and the source release's social relationship data.",
+  "methods_description": "Prefrontal cortex activity was recorded with a NIRx NIRSport system (8 sources, 7 detectors, 20 channels, 760 and 850 nm wavelengths, about 7.81 Hz sampling). A 30-s fixation cross preceded the first clip and separated the clips. Recordings are stored as SNIRF files of raw continuous-wave amplitude, with template optode positions taken from the NIRStar probeInfo files.",
   "license": "CC-BY-NC-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -23,16 +24,18 @@
       "term": "social relationships"
     },
     {
+      "term": "Prefrontal Cortex",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D017397"
+    },
+    {
       "term": "video viewing"
     },
     {
-      "term": "prefrontal cortex"
+      "term": "romantic and friendship interactions"
     },
     {
       "term": "personality"
-    },
-    {
-      "term": "Spectroscopy, Near-Infrared"
     }
   ],
   "related_identifiers": [
@@ -71,6 +74,5 @@
     ".tsv",
     ".yml"
   ],
-  "methods_description": "fNIRS was recorded with a NIRx system (NIRStar software) using 8 sources and 7 detectors, with a nominal source-detector distance of 30 mm. Recordings are stored as SNIRF files. Optode positions are template cap-layout coordinates taken from the NIRStar probeInfo files and were not digitised per participant.",
-  "source_hash": "f3fb769bbc553f85e77d6ccdac53c66ff92bec5ef1b124cf6c43d5de06f06d9e"
+  "source_hash": "394fe6728f12814edde2974702714bd0c390f35543bceb985af5e50231a27870"
 }
