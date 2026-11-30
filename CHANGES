@@ -1,3 +1,9 @@
+1.0.4 2026-11-30
+  - README: overview added (video-viewing conditions and relationship labels, fNIRS recordings, what was converted and excluded); obsolete NaN-position note removed and file count corrected to 69.
+  - SourceDatasets pinned to DR-NTU version 3.1.
+  - No data file changed.
+  - Version in dataset_description.json set to 1.0.4 (was 1.0.3).
+
 1.0.3 2026-11-29
   - CHANGES rewritten in the BIDS layout: newest version first, one entry per version, each dated with the day it was first recorded in the repository history; dated entries that had no version number are now listed under a version; entries recorded twice under one version number merged. No change description was removed.
   - Version in dataset_description.json set to 1.0.3 (was 1.0.1).

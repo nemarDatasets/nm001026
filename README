@@ -12,8 +12,7 @@ BIDS-formatted FNIRS dataset prepared for open release on NEMAR under **CC-BY-NC
 
 > The study was approved by the ethics committee and informed consent was obtained from all participants prior to the study. Ethics Statement The studies involving human participants were reviewed and approved by the Nanyang Technological University, Psychology Program, Ethics Committee. (europepmc:PMC7108494 (doi:10.3389/fpsyg.2020.00490))
 ## SNIRF container notes
-- Optode positions are stored as NaN in the SNIRF probe: the conversion kept only positions stored inside the original recording files, and these carried none (earlier versions of these files held zeros, which are not positions). Positions kept elsewhere in the original release (for example probe or layout files) may still be recovered.
-- All 70 files open with `mne.io.read_raw_snirf` (MNE-Python 1.13.2) and pass the pysnirf2 validator; the data arrays are identical to the previous version.
+- All 69 files open with `mne.io.read_raw_snirf` (MNE-Python 1.13.2) and pass the pysnirf2 validator; the data arrays are identical to the previous version.
 
 ## Optode positions
 - The recording files now carry 3D optode positions (SNIRF probe/sourcePos3D and detectorPos3D, millimetres) and optodes.tsv lists the same coordinates.
@@ -29,3 +28,11 @@ BIDS-formatted FNIRS dataset prepared for open release on NEMAR under **CC-BY-NC
 - Removed `sub-2016_task-nirs_run-677_nirs.snirf`: the source archive 3Love_65.zip stores the same NIRx recording twice (top level and a sub-folder); it is kept once.
 - The SNIRF files were not rewritten when the subjects were relabelled: the `SubjectID` tag inside each SNIRF file still holds the old label and should be ignored.
 - Missing samples in the source NIRx files are kept as NaN.
+
+## Overview
+
+- Study (DR-NTU description; Azhari et al. 2020, doi:10.3389/fpsyg.2020.00490): adults watched three 60-s mute video clips of a male-female pair eating, exercising or baking together. Before each clip they were told whether the pair were friends, siblings or romantic partners; the clip order was the same for everyone and only the relationship labels changed. A 30-s fixation cross preceded the first clip and separated the clips. Prefrontal activity was recorded with a NIRSport (NIRx; 8 sources, 7 detectors, 20 channels; 760 and 850 nm; 7.81 Hz).
+- Cohort (aggregate, paper): 69 adults, 44 women and 25 men, mean age about 21 years.
+- Source release: DR-NTU (Data) doi:10.21979/N9/TSVWRR, version 3.1 (2020-05-18), CC BY-NC 4.0. It lists 69 public recording archives (3Love_<N>.zip), three restricted stimulus videos (3Love_Stimuli 1-3.mp4) and 6 other public files (2 tables, 2 documents, 1 image, 1 text file).
+- What was converted: the NIRx recordings of the 69 public archives, one BIDS subject per archive (sub-<NN> = 3Love_<N>.zip; participants.tsv column source_id), task videoviewing: 69 SNIRF files with 40 channels each (20 channels x 2 wavelengths, raw CW amplitude; 7.8125 Hz in 66 files, 15.625 Hz in 3) and template optode positions (see Optode positions).
+- What was excluded: the three restricted stimulus videos are not in this copy and are not redistributed; the other public files of the release are not converted and stay at the source.
