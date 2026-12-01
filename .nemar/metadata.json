@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Viewing videos of different Social Relationship interactions: fNIRS and Social Relationship Data",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings of 69 adults who watched three 60-second silent video clips of a male-female pair eating, exercising or baking together. Before each clip, participants were told that the pair were friends, siblings or romantic partners, while the clip order stayed the same for everyone. Prefrontal activity was recorded during viewing. The BIDS copy also provides template optode positions and the source release's social relationship data.",
-  "methods_description": "Prefrontal cortex activity was recorded with a NIRx NIRSport system (8 sources, 7 detectors, 20 channels, 760 and 850 nm wavelengths, about 7.81 Hz sampling). A 30-s fixation cross preceded the first clip and separated the clips. Recordings are stored as SNIRF files of raw continuous-wave amplitude, with template optode positions taken from the NIRStar probeInfo files.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings of prefrontal cortex activity from 69 adults who watched three 60-second silent video clips of a male-female pair eating, exercising or baking together. Before each clip, participants were told whether the pair were friends, siblings or romantic partners, so only the relationship label changed across clips. The data are a BIDS conversion of the DR-NTU release and include template optode positions.",
+  "methods_description": "Prefrontal activity was recorded with a NIRx NIRSport (8 sources, 7 detectors, 20 channels; 760 and 850 nm wavelengths). The sampling rate is 7.8125 Hz in 66 files and 15.625 Hz in 3 files. A 30-s fixation cross preceded the first clip and separated the clips. Each clip lasted 60 s and the clip order was identical for all participants. Recordings are stored as raw continuous-wave amplitude in SNIRF files.",
   "license": "CC-BY-NC-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -32,10 +32,10 @@
       "term": "video viewing"
     },
     {
-      "term": "romantic and friendship interactions"
+      "term": "romantic relationships"
     },
     {
-      "term": "personality"
+      "term": "friendship"
     }
   ],
   "related_identifiers": [
@@ -47,7 +47,7 @@
     {
       "identifier": "10.3389/fpsyg.2020.00490",
       "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
+      "relation_type": "References"
     },
     {
       "identifier": "https://github.com/nemarDatasets/nm001026",
@@ -74,5 +74,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "394fe6728f12814edde2974702714bd0c390f35543bceb985af5e50231a27870"
+  "source_hash": "3250ff181e54372fb66aa96283c33e109a6b50956999227dbbc39353c8ed3de0"
 }
