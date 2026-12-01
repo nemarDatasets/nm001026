@@ -3,7 +3,7 @@
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-NC-4.0",
-  "Version": "1.0.4",
+  "Version": "1.0.5",
   "Authors": [
     "Esposito, Gianluca"
   ],
@@ -17,7 +17,7 @@
   "SourceDatasets": [
     {
       "URL": "https://researchdata.ntu.edu.sg/citation?persistentId=doi:10.21979/N9/TSVWRR",
-      "DOI": "doi:10.21979/n9/tsvwrr",
+      "DOI": "10.21979/n9/tsvwrr",
       "Version": "3.1"
     }
   ],
