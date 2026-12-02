@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Viewing videos of different Social Relationship interactions: fNIRS and Social Relationship Data",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings of prefrontal cortex activity from 69 adults who watched three 60-second silent video clips of a male-female pair eating, exercising or baking together. Before each clip, participants were told whether the pair were friends, siblings or romantic partners, so only the relationship label changed across clips. The data are a BIDS conversion of the DR-NTU release and include template optode positions.",
-  "methods_description": "Prefrontal activity was recorded with a NIRx NIRSport (8 sources, 7 detectors, 20 channels; 760 and 850 nm wavelengths). The sampling rate is 7.8125 Hz in 66 files and 15.625 Hz in 3 files. A 30-s fixation cross preceded the first clip and separated the clips. Each clip lasted 60 s and the clip order was identical for all participants. Recordings are stored as raw continuous-wave amplitude in SNIRF files.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 69 adults who watched three 60-second silent video clips of a male-female pair eating, exercising or baking together. Before each clip, participants were told that the pair were friends, siblings or romantic partners, while the clip order stayed the same. Prefrontal activity was recorded to study how perceived social relationship type affects brain responses. This is a BIDS conversion of a DR-NTU release.",
+  "methods_description": "Prefrontal hemodynamic activity was recorded with a NIRx NIRSport (8 sources, 7 detectors, 20 channels; 760 and 850 nm; about 7.81 Hz in 66 recordings and 15.625 Hz in 3 recordings). Each session began with a 30-s fixation cross, which also separated the three 60-s mute video clips. Relationship labels (friends, siblings, romantic partners) were given before each clip. Optode positions are template coordinates, not digitised per participant.",
   "license": "CC-BY-NC-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -24,18 +24,13 @@
       "term": "social relationships"
     },
     {
-      "term": "Prefrontal Cortex",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D017397"
+      "term": "prefrontal cortex"
     },
     {
       "term": "video viewing"
     },
     {
-      "term": "romantic relationships"
-    },
-    {
-      "term": "friendship"
+      "term": "romantic and friendship interactions"
     }
   ],
   "related_identifiers": [
@@ -47,7 +42,7 @@
     {
       "identifier": "10.3389/fpsyg.2020.00490",
       "identifier_type": "DOI",
-      "relation_type": "References"
+      "relation_type": "IsDescribedBy"
     },
     {
       "identifier": "https://github.com/nemarDatasets/nm001026",
@@ -70,9 +65,10 @@
   ],
   "formats": [
     ".json",
+    ".md",
     ".snirf",
     ".tsv",
     ".yml"
   ],
-  "source_hash": "3250ff181e54372fb66aa96283c33e109a6b50956999227dbbc39353c8ed3de0"
+  "source_hash": "7739952d946ea98a77c26163cdf20383551298da5c625701c8e707b500af5131"
 }
